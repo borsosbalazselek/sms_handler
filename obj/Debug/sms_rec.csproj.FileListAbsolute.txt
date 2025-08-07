@@ -1,0 +1,18 @@
+c:\users\tester-master\documents\visual studio 2013\Projects\sms_rec\sms_rec\bin\Debug\sms_rec.exe.config
+c:\users\tester-master\documents\visual studio 2013\Projects\sms_rec\sms_rec\bin\Debug\sms_rec.exe
+c:\users\tester-master\documents\visual studio 2013\Projects\sms_rec\sms_rec\bin\Debug\sms_rec.pdb
+c:\users\tester-master\documents\visual studio 2013\Projects\sms_rec\sms_rec\obj\Debug\sms_rec.csprojResolveAssemblyReference.cache
+c:\users\tester-master\documents\visual studio 2013\Projects\sms_rec\sms_rec\obj\Debug\sms_rec.Form1.resources
+c:\users\tester-master\documents\visual studio 2013\Projects\sms_rec\sms_rec\obj\Debug\sms_rec.Properties.Resources.resources
+c:\users\tester-master\documents\visual studio 2013\Projects\sms_rec\sms_rec\obj\Debug\sms_rec.csproj.GenerateResource.Cache
+c:\users\tester-master\documents\visual studio 2013\Projects\sms_rec\sms_rec\obj\Debug\sms_rec.exe
+c:\users\tester-master\documents\visual studio 2013\Projects\sms_rec\sms_rec\obj\Debug\sms_rec.pdb
+D:\Work\Finished\Puskás TIbi\SMS_kp\sms_rec\sms_rec\bin\Debug\sms_rec.exe.config
+D:\Work\Finished\Puskás TIbi\SMS_kp\sms_rec\sms_rec\obj\Debug\sms_rec.exe
+D:\Work\Finished\Puskás TIbi\SMS_kp\sms_rec\sms_rec\obj\Debug\sms_rec.pdb
+D:\Work\Finished\Puskás TIbi\SMS_kp\sms_rec\sms_rec\bin\Debug\sms_rec.exe
+D:\Work\Finished\Puskás TIbi\SMS_kp\sms_rec\sms_rec\bin\Debug\sms_rec.pdb
+D:\Work\Finished\Puskás TIbi\SMS_kp\sms_rec\sms_rec\obj\Debug\sms_rec.csprojResolveAssemblyReference.cache
+D:\Work\Finished\Puskás TIbi\SMS_kp\sms_rec\sms_rec\obj\Debug\sms_rec.Form1.resources
+D:\Work\Finished\Puskás TIbi\SMS_kp\sms_rec\sms_rec\obj\Debug\sms_rec.Properties.Resources.resources
+D:\Work\Finished\Puskás TIbi\SMS_kp\sms_rec\sms_rec\obj\Debug\sms_rec.csproj.GenerateResource.Cache
